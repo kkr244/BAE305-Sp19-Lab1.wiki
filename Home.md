@@ -8,8 +8,8 @@ For lab 1 we examined 4 resistors and 4 capacitors for their stated values vs. w
 4 resistors, 4 capacitors, oscilloscope, function generator, fluke and generic DMMs, and DC power supply.
 
 # Test Procedures
-1. a table was assembled using data of the 4 resistors: color pattern, expected value with tolerance %, min value, max value, measured values with fluke DMM, and measured values with generic DMM.
-2. a table was assembled using data of the 4 capacitors: color, expected value with tolerance %, measured values with fluke DMM, and measured values with generic DMM.
+1. A table was assembled using data of the 4 resistors: color pattern, expected value with tolerance %, min value, max value, measured values with fluke DMM, and measured values with generic DMM.
+2. A table was assembled using data of the 4 capacitors: color, expected value with tolerance %, measured values with fluke DMM, and measured values with generic DMM.
 3. With the DC power supply, each output (V1, V2, and 5V) was tested at 1.5V, 7.0V, and 12.0V. Using the DMM the actual value at each stop and output combination was recorded. 
 4. Using the function generator connected to the proto board and the oscope a circuit was made to create a 2kHz sine wave at max amplitude on the oscope. Part 1: Count the squares on the oscope screen. Part 2: Using the cursors on the oscope. Part 3: Using the measurement feature on the oscope. Part 4/5: Measure using the generic and fluke DMMs.
 
@@ -22,8 +22,11 @@ Tables for sections 3 and 4
 
 ![](https://i95.photobucket.com/albums/l160/kuntry_boi06/BAE305-LAB1-KRIEG-1.jpg)
 
-# Discusion
-Q1: Yes, there was slight variation, but they were close.
+# Discussion
+Q1: Yes, there was a slight variation, but they were close.
+
 Q2: They are all approximately 0.2- 0.3V above the DMM measurement.
-Q3: Yes, they do agree the values did not dievate more then roughly 0.02- 0.03 kHz from eachother.
+
+Q3: Yes, they do agree the values did not deviate more than roughly 0.02- 0.03 kHz from each other.
+
 Overall lab 1 was a reintroduction to basic circuit and lab components that will be used throughout the rest of the semester. The goal was to get comfortable with the equipment and test its accuracy/ precision when measuring various subjects. All the equipment used fell within the tolerance or acceptable value range of what was expected. Additionally, GitHub was introduced to become familiar with how to operate its basic functions, while confusing at first it is not to difficult to figure out. 
