@@ -17,5 +17,6 @@ For lab 1 we examined 4 resistors and 4 capacitors for their stated values vs. w
 1.
 ![](file:///C:/Users/Kenn/Desktop/305%20lab%201%20part%201.jpg)
 
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
